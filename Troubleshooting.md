@@ -11,13 +11,14 @@ Check the logs under [3 dot menu > Debug] for specific connection errors. There 
 1. Try [importing official Android Auto keys and certificates](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#keys-and-certificates).
 2. If you have expired Android Auto keys and certificates, try setting the date back on your headunit to before they expired.
 3. Try using the self-signed keys by disabling "Use imported keys".
-4. If you're using root mode, ensure you haven't denied Flywheel superuser access. Or, [use Shizuku mode](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#shizuku).
+4. If you're using root mode, ensure you haven't denied Flywheel superuser access. Alternatively, [try Shizuku mode](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#shizuku).
 
 If the above doesn't work, please [report a bug](https://github.com/Benjamin-Wiegand/Flywheel/issues/new/choose).
 
 ## Touch input isn't working
 
 ### Android 9 and below
+
 Unfortunately, touch input doesn't work on Android 9 and below yet. This is a known limitation due to the way touch inputs are being injected by Flywheel.
 
 ### Android 10 and above

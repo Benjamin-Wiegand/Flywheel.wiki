@@ -1,0 +1,26 @@
+> [!warning]
+> I have no idea how your specific car/headunit will react to communications from this app. Be prepared for unforeseen consequences.
+
+> [!note]
+> Some headunits **may** work with Flywheel's self-signed keys. If not, then you may need to [import keys and certificates extracted from the Android Auto app](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#keys-and-certificates).
+
+## Submitting a compatibility report
+
+If your headunit isn't listed, you accept the risks, and you want to help, please [open an issue](https://github.com/Benjamin-Wiegand/Flywheel/issues/new/choose) for a headunit compatibility report.
+
+## Compatibility
+
+### OEM Headunits
+
+- 2021-2024 Nissan Kicks SV/SR
+    - Model number: PN-4300
+    - Software Version: 432
+    - Authentication: Works with both self-signed (CN=Bob) and imported keys. Date is adjustable.
+    - Notes: Only tested outside of a car, I don't have the car, just the stereo.
+    - Tested by: [Benjamin Wiegand](https://github.com/Benjamin-Wiegand)
+
+### Emulators
+
+All of these emulators should work with Flywheel's auto-generated self-signed keys:
+- [OpenAuto](https://github.com/f1xpl/openauto/) (FOSS, not maintained)
+- [Headunit Reloaded](https://xdaforums.com/t/android-4-1-headunit-reloaded-for-android-auto-with-wifi.3432348/) (paid, proprietary)

@@ -23,3 +23,7 @@ After connecting for the first time, you may get a prompt like one of these:
 These prompts allow you to grant Flywheel permission to connect to your car over USB.
 
 If you see the Android Auto app pop up instead, please see [disabling Android Auto](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#disable-android-auto) in the setup guide.
+
+## Troubleshooting
+
+If something isn't working, check out the [troubleshooting guide](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Troubleshooting). 

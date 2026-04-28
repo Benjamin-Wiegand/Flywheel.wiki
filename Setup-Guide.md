@@ -74,6 +74,8 @@ To disable Android Auto:
 2. Find Android Auto in the list. You may have to select "Show system" from the 3 dot menu.
 3. Use the "Disable" button.
 
+You can re-enable Android Auto at any time through the same menu.
+
 ## Keys and Certificates
 
 > [!tip]
@@ -83,10 +85,18 @@ To disable Android Auto:
 
 Typically DIY, emulated, and aftermarket headunits won't try to authenticate connections as coming from the real Android Auto app. Official, OEM, and certified aftermarket headunits may not be so nice. 
 
-In these cases, you must import a private key and certificate chain extracted from the real Android Auto app. These change frequently and usually only last a few months before they expire. Instructions for this are not yet available in this repository, but there are multiple ways to go about it if you know what you're doing.
+In these cases, you must import a private key and certificate chain extracted from the real Android Auto app. These change frequently and usually only last a few months before they expire. 
+
+### Obtaining keys and certificates
+Instructions for this are not yet available in this repository, but there are multiple ways to go about it if you know what you're doing.
 
 *You may also be able to find working (but usually expired) Android Auto app key/certificate pairs from elsewhere on the Internet. These can work, but **you might have to set the clock back on your headunit to before they expired**. Flywheel will tell you if an imported certificate is expired.*
 
+### Importing keys and certificates
+
+1. Expand the 3 dot menu and go to [Settings > Keys and Certificates]
+2. Import PEM encoded X509 certificate (or chain) and matching PKCS8 private key through file picker
+3. Enable the "Use Imported Keys" switch
 
 ## Usage
 

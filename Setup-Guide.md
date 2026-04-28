@@ -22,6 +22,20 @@ You can grant these from [Settings > Apps > Flywheel > Permissions]:
 You can grant these from [Settings > Apps > Special app access]:
 - Notification read, reply & control: allows displaying and reading aloud (with TTS) notifications through your car.
 
+## Disable Android Auto
+
+If the Android Auto app is installed and enabled on your phone, it will try to take over the USB connection.
+
+It might look something like this when you try to connect:
+
+<img width="198" height="420" alt="image" src="https://github.com/user-attachments/assets/587108d6-2021-420e-9bd7-bb16e99826f1" />
+<img width="198" height="420" alt="image" src="https://github.com/user-attachments/assets/b170c3d1-c745-4082-baa2-4322f06323ba" />
+
+To disable Android Auto:
+1. Go to [Settings > Apps > All apps]
+2. Find Android Auto in the list. You may have to select "Show system" from the 3 dot menu.
+3. Use the "Disable" button.
+
 ## Elevated privileges
 
 The current development snapshot of Flywheel requires elevated privileges in some form (either through root or ADB). This is because Flywheel's car UI embeds other applications on your phone to be used through Flywheel.

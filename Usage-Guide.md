@@ -24,6 +24,11 @@ These prompts allow you to grant Flywheel permission to connect to your car over
 
 If you see the Android Auto app pop up instead, please see [disabling Android Auto](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#disable-android-auto) in the setup guide.
 
-## Troubleshooting
+## It works!
 
-If something isn't working, check out the [troubleshooting guide](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Troubleshooting). 
+Awesome! Please consider [submitting a compatibility report](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Headunit-Compatibility#submitting-a-compatibility-report) for your headunit model if it isn't already listed.
+
+## It doesn't work!
+
+Please check out the [troubleshooting guide](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Troubleshooting). 
+If it still isn't working, please [submit a bug report](https://github.com/Benjamin-Wiegand/Flywheel/issues/new/choose).

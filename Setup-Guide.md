@@ -13,7 +13,7 @@ Before installing, you may want to verify that your device is capable of running
 
 Flywheel does not currently have any stable releases. You can try a debug pre-release .apk file [from the releases tab](https://github.com/Benjamin-Wiegand/Flywheel/releases).
 
-These apk files are signed and should be normally installable. Unfortunately, this may change soon on certified Android devices due to <a href="https://keepandroidopen.org/" target="_blank">new upcoming restrictions</a>.
+These apk files are signed and should be normally installable. Unfortunately, this may change soon on certified Android devices due to [new upcoming restrictions](https://keepandroidopen.org/).
 
 ## Permissions
 

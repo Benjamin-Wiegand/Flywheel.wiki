@@ -20,8 +20,7 @@ Check out the [setup guide](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Se
 
 ### Interoperability
 - Targets compatibility with the protocol used by Android Auto
-- Import keys and certificates to pretend to be the official Android Auto app
-  - *enables authentication with OEM/certified headunits*
+- Supports importing keys and certificates from the official Android Auto app to pass authentication with OEM/certified headunits
 
 ### Security and Privacy
 - Phone must be unlocked at least once after connection to access UI

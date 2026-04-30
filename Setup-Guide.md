@@ -6,14 +6,14 @@
 
 ## Check compatibility
 
-Before installing, you may want to check that you are able to run Flywheel:
+Before installing, you may want to verify that your device is capable of running Flywheel:
 - [Phone compatibility](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Phone-Compatibility)
 
 ## Downloading
 
 Flywheel does not currently have any stable releases. You can try a debug pre-release .apk file [from the releases tab](https://github.com/Benjamin-Wiegand/Flywheel/releases).
 
-These apk files are signed and should be normally installable. Unfortunately, this may change soon on certified Android devices due to [new upcoming restrictions](https://keepandroidopen.org/).
+These apk files are signed and should be normally installable. Unfortunately, this may change soon on certified Android devices due to <a href="https://keepandroidopen.org/" target="_blank">new upcoming restrictions</a>.
 
 ## Permissions
 

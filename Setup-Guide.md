@@ -100,4 +100,4 @@ Instructions for this are not yet available in this repository, but there are mu
 
 ## Usage
 
-Now that everything is set up, head over to the [usage guide]() (TODO) for usage information.
+Now that everything is set up, head over to the [usage guide](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Usage-Guide) for additional usage information.

@@ -33,5 +33,5 @@ Flywheel has been tested to work on chipsets from these vendors:
 
 ## Privilege elevation
 
-Flywheel currently requires privilege escalation in the form of root or Shizuku. See the [setup guide](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#elevated-privileges) for more information.
+Flywheel currently requires privilege elevation in the form of either root (via a su binary) or ADB (via Shizuku). See the [setup guide](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#elevated-privileges) for more information.
 

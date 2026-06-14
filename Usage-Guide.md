@@ -10,11 +10,12 @@ Please see the [Setup Guide](https://github.com/Benjamin-Wiegand/Flywheel/wiki/S
 
 ## Connecting your car
 
+### Over USB
 Currently, the only supported connection mode is USB.
 
 By default, you will have to **unlock your phone before connecting your car over USB**. This is for security, as Flywheel's UI allows full access to your phone as if it was unlocked.
 
-### First time connection
+#### First time connection
 After connecting for the first time, you may get a prompt like one of these:
 
 <img width="420" height="251" alt="image" src="https://github.com/user-attachments/assets/99a5b959-bbb9-4db3-872c-c0eb8d22d04d" />
@@ -24,6 +25,18 @@ These prompts allow you to grant Flywheel permission to connect to your car over
 
 If you see the Android Auto app pop up instead, please see [disabling Android Auto](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#disable-android-auto) in the setup guide.
 
+### Wirelessly
+
+> [!warning]
+> Wireless support in Flywheel is experimental, and has only been tested with emulators. 
+
+Prerequisites:
+- you must pair your car over Bluetooth via your phone settings
+- your device must support peer-to-peer WiFi
+- Android 10+ is currently required
+- only Android 12+ can currently use auto-connect
+
+You can try it by using the "setup bluetooth auto-connect" and "force connect bluetooth" options in the 3 dot menu on the Debug screen.
 
 ## The app drawer
 

@@ -30,3 +30,4 @@ These emulators work with Flywheel's auto-generated self-signed keys unless othe
 - [Headunit Reloaded](https://xdaforums.com/t/android-4-1-headunit-reloaded-for-android-auto-with-wifi.3432348/) (paid, proprietary)
 - [Desktop Head Unit](https://developer.android.com/training/cars/testing/dhu) (free, proprietary)
     - Requires [extracted keys](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#keys-and-certificates)
+    - intended for developers, not ideal for normal usage

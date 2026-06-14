@@ -2,7 +2,7 @@
 > I have no idea how your specific car/headunit will react to communications from this app. Be prepared for unforeseen consequences.
 
 > [!note]
-> Some headunits **may** work with Flywheel's self-signed keys. If not, then you may need to [import keys and certificates extracted from the Android Auto app](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#keys-and-certificates).
+> Some headunits **may** work with Flywheel's self-signed keys. If not, then you may need to [import extracted keys](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#keys-and-certificates).
 
 ## Submitting a compatibility report
 
@@ -21,6 +21,12 @@ If your headunit isn't listed, you accept the risks, and you want to help, pleas
 
 ### Emulators
 
-All of these emulators should work with Flywheel's auto-generated self-signed keys:
+These emulators work with Flywheel's auto-generated self-signed keys unless otherwise noted
+
 - [OpenAuto](https://github.com/f1xpl/openauto/) (FOSS, not maintained)
+- [Headunit Revived](https://github.com/andreknieriem/headunit-revived/) (FOSS)
+    - in Headunit Revived: use H.264, disable AAC
+    - in Flywheel: disable "Frame rate optimization" under video settings
 - [Headunit Reloaded](https://xdaforums.com/t/android-4-1-headunit-reloaded-for-android-auto-with-wifi.3432348/) (paid, proprietary)
+- [Desktop Head Unit](https://developer.android.com/training/cars/testing/dhu) (free, proprietary)
+    - Requires [extracted keys](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#keys-and-certificates)

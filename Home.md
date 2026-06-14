@@ -29,12 +29,14 @@ Check out the [setup guide](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Se
 
 ### Connection methods
 - USB accessory connection
+- Wireless (p2p WiFi, initiated over Bluetooth)
+- TCP development server
 
 ### Outputs
 
 #### Video
 - Encodings: H.264
-- Resolution: 480p, 720p, 1080p
+- Resolution: 480p, 720p, 1080p, 1440p, 2160p
 - Refresh rate: 30, 60
 - Supports non-standard aspect ratios
 

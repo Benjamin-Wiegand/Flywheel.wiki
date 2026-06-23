@@ -16,16 +16,21 @@ If your headunit isn't listed, you accept the risks, and you want to help, pleas
     - Model number: PN-4300
     - Software version: 432
     - Connection method: USB
-    - Authentication: Works with both self-signed (CN=Bob) and imported keys. Date is adjustable.
+    - Authentication: Works with both self-signed and imported keys. Date is adjustable.
     - Notes: Only tested outside of a car, I don't have the car, just the stereo.
     - Tested by: [Benjamin Wiegand](https://github.com/Benjamin-Wiegand)
 
-- 2022 GMC Sierra (13.4" version)
+- 2022 GMC Sierra 1500 (13.4" touch screen version)
     - Software Version: Android Automotive OS
     - Authentication: Works with imported keys.
     - Connection method: USB (wireless untested)
     - Notes: AAC audio isn't supported in Flywheel yet, but it still works with PCM
     - Tested by: [Nick](https://github.com/4channel)
+
+### Wireless adapters
+
+- [AAWireless TWO](https://www.aawireless.io/en/products/aawireless-two)
+    - Works with self-signed keys with passthrough disabled
 
 ### Emulators
 

@@ -100,6 +100,14 @@ Instructions for this are not yet available in this repository, but there are mu
 2. Import PEM encoded X509 certificate (or chain) and matching PKCS8 private key through file picker
 3. Enable the "Use Imported Keys" switch
 
+### Alternatives
+
+Some wireless adapters may allow you to effectively bypass this requirement if they provide their own certificates/keys for the headunit connection.
+
+One such example is the AAWireless adapter with passthrough mode disabled. 
+
+Please note that real keys from the Android Auto app are only valid for a few months after creation, so these adapters may try to use headunit keys instead, which might not work with your car. (The AAWireless adapter does, for example).
+
 ## Usage
 
 Now that everything is set up, head over to the [usage guide](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Usage-Guide) for additional usage information.

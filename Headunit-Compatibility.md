@@ -30,7 +30,7 @@ If your headunit isn't listed, you accept the risks, and you want to help, pleas
 ### Wireless adapters
 
 - [AAWireless TWO](https://www.aawireless.io/en/products/aawireless-two)
-    - Works with self-signed keys with passthrough disabled
+    - Works with self-signed keys if passthrough is disabled
 
 ### Emulators
 

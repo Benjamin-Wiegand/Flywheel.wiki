@@ -27,8 +27,8 @@ If you see the Android Auto app pop up instead, please see [disabling Android Au
 
 ### Wirelessly
 
-> [!warning]
-> Wireless support in Flywheel is experimental, and has only been tested with emulators. 
+> [!caution]
+> Wireless support in Flywheel is experimental, and security is not guaranteed.
 
 Prerequisites:
 - you must pair your car over Bluetooth via your phone settings

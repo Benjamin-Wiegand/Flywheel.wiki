@@ -20,14 +20,9 @@ These apk files are signed and should be normally installable. Unfortunately, th
 > [!tip]
 > On Android 15 and above, if you installed an APK from the releases tab, you may need to go to [Settings > Apps > Flywheel > 3 dot menu > Special App Access] before Android will let you grant some of Flywheel's permissions.
 
-Flywheel does not request certain permissions yet. Failure to grant these permissions results in silently degraded functionality.
+A list of optional and required permissions can be granted by going to the permissions menu [3 dot menu > Permissions]. Flywheel will prompt you on startup if you are missing required permissions.
 
-You can grant these from [Settings > Apps > Flywheel > Permissions]:
-- Microphone: needed for audio capture on Android 11 and below.
-- Phone: enhances the information shown with the network status indicators on some versions of Android.
-
-You can grant these from [Settings > Apps > Special app access]:
-- Notification read, reply & control: allows displaying and reading aloud (with TTS) notifications through your car.
+Depending on your configured settings, you may need to grant a different set of permissions.
 
 ## Elevated privileges
 

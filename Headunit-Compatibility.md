@@ -14,6 +14,7 @@ If your headunit isn't listed, you accept the risks, and you want to help, pleas
 
 - 2021-2024 Nissan Kicks SV/SR
     - Model number: PN-4300
+    - Software type: Proprietary
     - Software version: 432
     - Connection method: USB
     - Authentication: Works with both self-signed and imported keys. Date is adjustable.
@@ -21,14 +22,16 @@ If your headunit isn't listed, you accept the risks, and you want to help, pleas
     - Tested by: [Benjamin Wiegand](https://github.com/Benjamin-Wiegand)
 
 - 2022 GMC Sierra 1500 (13.4" touch screen version)
-    - Software Version: Android Automotive OS
+    - Software Version: ?
+    - Software type: Android Automotive OS / Google built-in
     - Authentication: Works with imported keys. Self-signed keys untested.
     - Connection method: USB (wireless untested)
     - Unsupported features: AAC audio (works with PCM)
     - Tested by: [Nick](https://github.com/4channel)
 
 - 2022-2025 Jeep (Grand) Wagoneer
-    - Software Version: OPM1.171019.025
+    - Software Version: UConnect OPM1.171019.025
+    - Software type: Android / Stellantis
     - Authentication: Requires imported keys.
     - Connection method: USB (wireless untested)
     - Unsupported features: AAC audio (works with PCM)

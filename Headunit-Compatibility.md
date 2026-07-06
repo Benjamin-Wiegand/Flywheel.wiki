@@ -22,10 +22,22 @@ If your headunit isn't listed, you accept the risks, and you want to help, pleas
 
 - 2022 GMC Sierra 1500 (13.4" touch screen version)
     - Software Version: Android Automotive OS
-    - Authentication: Works with imported keys.
+    - Authentication: Works with imported keys. Self-signed keys untested.
     - Connection method: USB (wireless untested)
-    - Notes: AAC audio isn't supported in Flywheel yet, but it still works with PCM
+    - Unsupported features: AAC audio (works with PCM)
     - Tested by: [Nick](https://github.com/4channel)
+
+- 2022-2025 Jeep (Grand) Wagoneer
+    - Software Version: OPM1.171019.025
+    - Authentication: Requires imported keys.
+    - Connection method: USB (wireless untested)
+    - Unsupported features: AAC audio (works with PCM)
+    - Notes: 
+        - Reports to be "Stellantis R1H", perhaps Flywheel may work with other Stellantis cars?
+        - The Wagoneer appears to use the same software as the Grand Wagoneer
+        - Reports Android version number but not marketed as "Google built-in"
+        - Didn't have access for long enough to confirm if the date is adjustable for authentication
+    - Tested by: [Benjamin Wiegand](https://github.com/Benjamin-Wiegand)
 
 ### Wireless adapters
 

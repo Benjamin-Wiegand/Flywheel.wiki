@@ -4,11 +4,6 @@
 > - Do not use it while driving.
 > - I am not responsible for bricked headunits.
 
-## Check compatibility
-
-Before installing, you may want to verify that your device is capable of running Flywheel:
-- [Phone compatibility](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Phone-Compatibility)
-
 ## Downloading
 
 Flywheel does not currently have any stable releases. You can try a debug pre-release .apk file [from the releases tab](https://github.com/Benjamin-Wiegand/Flywheel/releases).

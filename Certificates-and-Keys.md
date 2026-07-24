@@ -1,10 +1,5 @@
 # Certificates and Keys
 
-> [!tip]
-> It is advisable to try Flywheel without setting up a custom key/certificate pair first. 
-> 
-> If that doesn't work, you may need to follow this section.
-
 ## The problem
 
 This section provides more information about the authentication used in Android Auto, and why certificates and keys are sometimes necessary, and sometimes not necessary to use Flywheel.
@@ -33,6 +28,11 @@ The certificate has a specific period of validity, usually starting at Jul 4, 20
 
 ## What to do about it
 
+> [!tip]
+> It is advisable to try Flywheel without setting up a custom key/certificate pair first. 
+> 
+> If that doesn't work, you may need to follow this section.
+
 ### Using extracted keys and certificates
 
 #### Obtaining certificates and keys
@@ -42,12 +42,12 @@ Instructions for this are not yet available in this repository, but there are mu
 
 #### How to create a bundle
 
+If you have a PEM encoded private key and certificate as separate files, you can use a text editor to create the bundle. PEM files are just normal text files with base64 encoded blocks.
+
 Flywheel expects the PEM bundle to contain:
 - a single PKCS#8 encoded private RSA key
 - one or more X.509 encoded certificates
 - the first X.509 certificate in the file must have a public key matching the included private key (usually it has "O=CarService" in the subject)
-
-If you have a PEM encoded private key and certificate as separate files, you can use a text editor to create the bundle. PEM files are just normal text files with base64 encoded blocks.
 
 The bundle should be formatted like:
 

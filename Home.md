@@ -13,50 +13,64 @@ Check out the [setup guide](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Se
 
 ## Features
 
+### Connection
+
 | connection method      | status       |
 |------------------------|--------------|
 | USB Accessory          | working      |
 | TCP development server | working      |
 | Wireless               | experimental |
 
-### Outputs
+### Video
 
-#### Video
+| format                | status  |
+|-----------------------|---------|
+| H.264                 | working |
+| H.265                 | TODO    |
 
+| resolution | status  |
+|------------|---------|
+| 480p       | working |
+| 720p       | working |
+| 1080p      | working |
+| 1440p      | partial |
+| 2160p      | partial |
 
-- Encodings: H.264
-- Resolution: 480p, 720p, 1080p, 1440p, 2160p
-- Refresh rate: 30, 60
-- Supports non-standard aspect ratios
+note: 1440p and 2160p may require H.265, which is not implemented yet.
 
-#### Audio
-- Encodings: 8/16/24/32-bit PCM
-- Channel setup: mono, stereo
+| refresh rate | status  |
+|--------------|---------|
+| 30           | working |
+| 60           | working |
 
-### Inputs
-- Touch input (with multi-touch)
-- Button input
-- Rotary input
+### Audio
 
-### User interface
+| format                | status  |
+|-----------------------|---------|
+| PCM                   | working |
+| AAC                   | TODO    |
 
-#### App drawer
+| channel setup         | status  |
+|-----------------------|---------|
+| mono                  | working |
+| stereo                | working |
+
+### Input
+
+| input        | status  |
+|--------------|---------|
+| touch screen | working |
+| buttons      | working |
+| rotary       | partial |
+| touchpad     | TODO    |
+
+### Other
+
 - Open and project nearly any app installed on your phone
-- Filter by category tab
-
-#### Dock
+- Split-screen multiple apps
 - Workspace-like app switching through dock items
 - Time, battery, and network indicators
-
-#### Notifications
 - Pop-up notification showing first line of text
-- Tap to read aloud
-
-#### More
-- Split-screen multiple apps
-- Phone keyboard input
-
-### More
-- Configurable grace period to keep apps and UI alive for re-connection
+- Tap notifications to read aloud
+- Phone keyboard input (somewhat)
 - Minimal package size (<10 MB)
-- Advanced video quality settings

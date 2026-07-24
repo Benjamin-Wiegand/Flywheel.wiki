@@ -22,7 +22,7 @@ Flywheel has been tested to work on these vendor software versions (with or with
   - If using Shizuku, enable [Developer options > USB Debugging (Security settings)]
 - Stock Google Pixel (Android 9, 10, 13, 16)
 - LineageOS 18, 21, 22, 23 (Android 11, 14, 15, 16)
-- GrapheneOS (Android 16)
+- GrapheneOS (Android 16, 17)
 
 ## Chipset vendors
 

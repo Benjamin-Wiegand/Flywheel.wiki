@@ -6,14 +6,25 @@ Please read through this section before [reporting a bug](https://github.com/Ben
 Please consult the setup guide for [how to disable Android Auto](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#disable-android-auto).
 
 ## Flywheel fails to connect
-Check the logs under [3 dot menu > Debug] for specific connection errors. There is no UI for it yet.
+Check your notifications for any specific error messages from Flywheel.
 
-1. Try [importing official Android Auto keys and certificates](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#keys-and-certificates).
-2. If you have expired Android Auto keys and certificates, try setting the date back on your headunit to before they expired.
-3. Try using the self-signed keys by disabling "Use imported keys".
-4. If you're using root mode, ensure you haven't denied Flywheel superuser access. Alternatively, [try Shizuku mode](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#shizuku).
+For more detailed information, check the logs under [3 dot menu > Debug].
 
-If the above doesn't work, please [report a bug](https://github.com/Benjamin-Wiegand/Flywheel/issues/new/choose).
+### Authentication error
+You may have to [import official Android Auto certificates and keys](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Certificates-and-Keys).
+
+If you have an expired certificate, you may be able to set the date back on your headunit to before it expired as a workaround.
+
+### SSL/TLS handshake error
+If you're using imported keys, they may be corrupted or invalid. 
+
+If you are using self-signed keys, you may need to follow the steps for an [authentication error](#authentication-error).
+
+If you get the same error with both, it may be a bug or an unexplored edge case. Please follow the steps for [reporting a bug](#report-a-bug).
+
+### Something else
+
+Please follow the instructions in the error message, if any. If there are none, or they don't work, follow the steps for [reporting a bug](#report-a-bug).
 
 ## Touch input isn't working
 
@@ -23,28 +34,38 @@ Unfortunately, touch input doesn't work on Android 9 and below yet. This is a kn
 
 ### Android 10 and above
 
-1. Try turning your screen on and/or unlocking your phone. Some versions of Android stop accepting touch inputs when the screen is off.
+Try turning your screen on and/or unlocking your phone. Flywheel has a setting called "Prevent display sleep while connected" which is supposed to keep the display on, as touch inputs may stop being accepted when the screen is off. This is usually the case even if your phone has an "always-on-display".
 
-If the above doesn't work, please [report a bug](https://github.com/Benjamin-Wiegand/Flywheel/issues/new/choose).
+If the above doesn't work, please follow the steps for [reporting a bug](#report-a-bug).
 
 ## Notifications aren't being read aloud
 
-When on-screen notifications are tapped, they are supposed to be read aloud with the default text-to-speech engine configured on your device. 
-
-If you hear nothing, you may not have the default TTS engine configured correctly:
-- The most common cause is not having any TTS engine installed at all, since Google's TTS engine is typically removed when de-Googling, leaving nothing.
-- Another common cause is not having properly selected and set up the TTS engine in your device settings. 
+When on-screen notifications are tapped, they are supposed to be read aloud with the default text-to-speech engine configured on your device. If you've flashed AOSP, LineageOS, or some other de-Googled ROM on your phone, you will probably need to set one up.
 
 ### Installing a TTS engine
 
-Personally, I still use [eSpeak](https://f-droid.org/en/packages/com.reecedunn.espeak/) due to its simplicity, consistency, and reliability, but with a reasonably fast phone you can get significantly higher quality dictation from [some of the other](https://search.f-droid.org/?q=TTS) [TTS engines on F-Droid](https://search.f-droid.org/?q=text-to-speech).
+Personally, I still use [eSpeak](https://f-droid.org/en/packages/com.reecedunn.espeak/) due to its simplicity, consistency, and reliability, but with a reasonably fast phone you can get significantly higher quality results from [some of the other](https://search.f-droid.org/?q=TTS) [TTS engines on F-Droid](https://search.f-droid.org/?q=text-to-speech).
 
+### Setting it as the default
 After installing and possibly opening and configuring your app of choice:
+
 1. Go to [Settings > Accessibility > Text-to-speech output]
 2. Change the "Preferred engine" to the engine you want to use
-3. Use the "Play" button to make sure it works (you may have to exit and re-open the Text-to-speech output settings first).
+3. Use the "Play" button to make sure it works (you may have to close and re-open Settings first).
 
 ## Report a bug
 
-If your issue wasn't mentioned here or the advice didn't work, please [submit a bug report](https://github.com/Benjamin-Wiegand/Flywheel/issues/new/choose).
+If your issue wasn't mentioned here or the advice didn't work, you can try searching [the issue tracker](https://github.com/Benjamin-Wiegand/Flywheel/issues) to see if anyone else has the same problem and possibly a temporary solution until it's fixed.
 
+Otherwise, please [submit a bug report](https://github.com/Benjamin-Wiegand/Flywheel/issues/new/choose). If possible, please include a [log recording](#recording-logs) along with a detailed description of the issue in your bug report to make it easier to identify and fix.
+
+### Recording logs
+
+Logs can be recorded within Flywheel from the debug menu.
+
+1. Go to the debug menu [3 dot menu > Debug] and press the "start recording" button.
+2. Optionally, enter a custom name for the recording in the dialog.
+3. Reproduce the issue.
+4. When done, press the "stop recording" button in the debug menu.
+
+To view or export log recordings, select the "Log Recordings" button from the debug menu (it may be in the 3 dot menu). From there you can tap the specific log recording and select "export" to save it via a file browser.

@@ -16,18 +16,15 @@ On Android 15 and above, if you installed an APK from the releases tab, you may 
 
 ## Elevated privileges
 
-The current development snapshot of Flywheel requires elevated privileges in some form (either through root or ADB). This is because Flywheel's car UI embeds other applications on your phone to be used through Flywheel.
+The current version of Flywheel requires elevated privileges in some form (either through root or ADB). This is because Flywheel's car UI embeds other applications on your phone to be used through Flywheel.
 
 If your device is not rooted or you are unsure, see the [Shizuku](#Shizuku) section.
 
-If your device is rooted, you won't need to change anything.
-
 ### root
-Flywheel uses root mode by default. 
 
 Root mode requires your phone to be rooted with Magisk, KernelSU, or some other root solution which provides a `su` binary. If you don't know what any of that means, you device probably isn't rooted.
 
-To enable root mode:
+To switch to root mode:
 1. Open Flywheel
 2. Expand the 3 dot menu and tap "Settings"
 3. Change "Privilege mode" to "root"
@@ -41,8 +38,9 @@ Shizuku mode has some limitations:
 - On some phones, connecting anything over USB will cause Shizuku to die. Flywheel adds a grace period in this mode to allow time to re-launch Shizuku. (Please note that starting Shizuku usually requires a WiFi network!)
 - Apps that use FLAG_SECURE will not be viewable on the car display. This is a permission limitation of the ADB Shell.
 - Shizuku, and by extension Flywheel, will not work after a reboot until you start Shizuku again.
+- Normally, a WiFi connection or computer is required to start Shizuku
 
-To enable Shizuku mode:
+To set up Shizuku mode:
 1. [Install](https://shizuku.rikka.app/download/) and [set up](https://shizuku.rikka.app/guide/setup/) Shizuku if you haven't already.
 2. Open Flywheel
 3. Expand the 3 dot menu and tap "Settings"
@@ -83,7 +81,7 @@ After connecting for the first time, you may get a prompt like one of these:
 
 These prompts allow you to grant Flywheel permission to connect to your car over USB.
 
-If you see the Android Auto app pop up instead, please see [disabling Android Auto](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Setup-Guide#disable-android-auto) in the setup guide.
+If you see the Android Auto app pop up instead, please see [disabling Android Auto](#disable-android-auto) in the setup guide.
 
 ### Wirelessly
 

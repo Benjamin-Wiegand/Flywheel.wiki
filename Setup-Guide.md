@@ -15,14 +15,9 @@ Flywheel does not currently have any stable releases. You can try a debug pre-re
 
 These apk files are signed and should be normally installable. Unfortunately, this may change soon on certified Android devices due to [new upcoming restrictions](https://keepandroidopen.org/).
 
-## Permissions
+## Special access
 
-> [!tip]
-> On Android 15 and above, if you installed an APK from the releases tab, you may need to go to [Settings > Apps > Flywheel > 3 dot menu > Special App Access] before Android will let you grant some of Flywheel's permissions.
-
-A list of optional and required permissions can be granted by going to the permissions menu [3 dot menu > Permissions]. Flywheel will prompt you on startup if you are missing required permissions.
-
-Depending on your configured settings, you may need to grant a different set of permissions.
+On Android 15 and above, if you installed an APK from the releases tab, you may need to go to [Settings > Apps > Flywheel > 3 dot menu > Special App Access] before Android will let you grant some of Flywheel's permissions.
 
 ## Elevated privileges
 
@@ -80,34 +75,6 @@ You can re-enable Android Auto at any time through the same menu.
 
 ## Keys and Certificates
 
-> [!tip]
-> It is advisable to try Flywheel without setting up a custom key/certificate pair first. 
-> 
-> If that doesn't work, you may need to follow this section.
+Some (usually official/OEM) headunits may require certificates and keys which are endorsed by Google. These are not included in Flywheel, and must be manually imported.
 
-Typically DIY, emulated, and aftermarket headunits won't try to authenticate connections as coming from the real Android Auto app. Official, OEM, and certified aftermarket headunits may not be so nice. 
-
-In these cases, you must import a private key and certificate chain extracted from the real Android Auto app. These change frequently and usually only last a few months before they expire. 
-
-### Obtaining keys and certificates
-Instructions for this are not yet available in this repository, but there are multiple ways to go about it if you know what you're doing.
-
-*You may also be able to find working (but usually expired) Android Auto app key/certificate pairs from elsewhere on the Internet. These can work, but **you might have to set the clock back on your headunit to before they expired**. Flywheel will tell you if an imported certificate is expired.*
-
-### Importing keys and certificates
-
-1. Expand the 3 dot menu and go to [Settings > Keys and Certificates]
-2. Import PEM encoded X509 certificate (or chain) and matching PKCS8 private key through file picker
-3. Enable the "Use Imported Keys" switch
-
-### Alternatives
-
-Some wireless adapters may allow you to effectively bypass this requirement if they provide their own certificates/keys for the headunit connection.
-
-One such example is the AAWireless adapter with passthrough mode disabled. 
-
-Please note that real keys from the Android Auto app are only valid for a few months after creation, so these adapters may try to use headunit keys instead, which might not work with your car. (The AAWireless adapter does, for example).
-
-## Usage
-
-Now that everything is set up, head over to the [usage guide](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Usage-Guide) for additional usage information.
+For more information, see [the Certificates and Keys page](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Certificates-and-Keys).

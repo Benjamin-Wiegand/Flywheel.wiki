@@ -107,5 +107,4 @@ Please consider [submitting a compatibility report](https://github.com/Benjamin-
 
 ## It doesn't work, what can I do?
 
-Please check out the [troubleshooting guide](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Troubleshooting). 
-If it still isn't working, please [submit a bug report](https://github.com/Benjamin-Wiegand/Flywheel/issues/new/choose).
+Please check out the [troubleshooting guide](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Troubleshooting).

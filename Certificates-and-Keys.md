@@ -21,7 +21,7 @@ Since the certificate must be endorsed by Google and the private key must be end
 
 ### Why they're sometimes not needed
 
-Typically DIY, emulated, and aftermarket headunit implementations (which are not Google certified) don't actually have a reason to require a Google endorsed certificate, so they don't. In fact, it may be explicitly avoided, as doing so would require including Google's automotive link certificate in the software. In these cases, you can use Flywheel's self-signed keys without issue, and don't need to extract or import anything.
+Typically DIY, emulated, and aftermarket headunit implementations (which are not Google certified) don't actually have a reason to require a Google endorsed certificate, so they don't. In these cases, you can use Flywheel's self-signed keys without issue, and don't need to extract or import anything.
 
 Official, OEM, and certified aftermarket headunits may not be so nice.
 

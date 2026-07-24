@@ -1,7 +1,6 @@
 > [!caution]
 > - Flywheel is still experimental software.
 > - Use it at your own risk.
-> - Do not use it while driving.
 > - I am not responsible for bricked headunits.
 
 ## Downloading

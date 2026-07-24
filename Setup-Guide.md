@@ -73,14 +73,6 @@ To disable Android Auto:
 
 You can re-enable Android Auto at any time through the same menu.
 
-## Keys and Certificates
-
-Some (usually official/OEM) headunits may require certificates and keys which are endorsed by Google. These are not included in Flywheel, and must be manually imported.
-
-For more information, see [the Certificates and Keys page](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Certificates-and-Keys).
-
-
-
 ## Connecting your car
 
 ### Over USB
@@ -111,3 +103,17 @@ Prerequisites:
 
 You can try it by using the "setup bluetooth auto-connect" and "force connect bluetooth" options in the 3 dot menu on the Debug screen.
 
+## Keys and Certificates
+
+Some (usually official/OEM) headunits may require certificates and keys which are endorsed by Google. These are not included in Flywheel, and must be manually imported.
+
+For more information, see [the Certificates and Keys page](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Certificates-and-Keys).
+
+## It works, what now?
+
+Please consider [submitting a compatibility report](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Headunit-Compatibility#submitting-a-compatibility-report) for your headunit model if it isn't already listed.
+
+## It doesn't work, what can I do?
+
+Please check out the [troubleshooting guide](https://github.com/Benjamin-Wiegand/Flywheel/wiki/Troubleshooting). 
+If it still isn't working, please [submit a bug report](https://github.com/Benjamin-Wiegand/Flywheel/issues/new/choose).

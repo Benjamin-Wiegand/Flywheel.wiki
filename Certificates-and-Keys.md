@@ -43,7 +43,8 @@ Since KeyXposer requires a rooted phone with Google services installed, it may n
 
 #### How to create a bundle
 
-If you use 
+> [!note]
+> If you exported a bundle from KeyXposer, you can skip to [Importing the bundle](#importing-the-bundle).
 
 If you have a PEM encoded private key and certificate as separate files, you can use a text editor to create the bundle. PEM files are just normal text files with base64 encoded blocks.
 

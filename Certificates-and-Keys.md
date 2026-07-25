@@ -36,11 +36,14 @@ The certificate has a specific period of validity, usually starting at Jul 4, 20
 ### Using extracted keys and certificates
 
 #### Obtaining certificates and keys
-Instructions for this are not yet available in this repository, but there are multiple ways to go about it if you know what you're doing.
 
-*You may also be able to find working (but usually expired) Android Auto app key/certificate pairs from elsewhere on the Internet. These can work, but **you might have to set the clock back on your headunit to before they expired**. Flywheel will tell you if an imported certificate is expired.*
+To extract keys from the Android Auto app, you can use [KeyXposer](https://github.com/Benjamin-Wiegand/KeyXposer). 
+
+Since KeyXposer requires a rooted phone with Google services installed, it may not be a good solution for everyone. Hopefully more accessible solutions are available in the future.
 
 #### How to create a bundle
+
+If you use 
 
 If you have a PEM encoded private key and certificate as separate files, you can use a text editor to create the bundle. PEM files are just normal text files with base64 encoded blocks.
 

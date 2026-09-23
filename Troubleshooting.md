@@ -22,6 +22,10 @@ If you are using self-signed keys, you may need to follow the steps for an [auth
 
 If you get the same error with both, it may be a bug or an unexplored edge case. Please follow the steps for [reporting a bug](#report-a-bug).
 
+### Nothing happens (no error)
+
+Try rebooting your phone, checking the cable, etc. If nothing works, please [report a bug](#report-a-bug).
+
 ### Something else
 
 Please follow the instructions in the error message, if any. If there are none, or they don't work, follow the steps for [reporting a bug](#report-a-bug).

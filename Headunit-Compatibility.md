@@ -42,6 +42,14 @@ If your headunit isn't listed, you accept the risks, and you want to help, pleas
         - Didn't have access for long enough to confirm if the date is adjustable for authentication
     - Tested by: [Benjamin Wiegand](https://github.com/Benjamin-Wiegand)
 
+- 2020 Hyundai Elantra
+    - Model number: ADPE
+    - Software type: Proprietary
+    - Software Version: ADPE.USA.SOP.V120.201013.STD_H
+    - Authentication: Requires imported keys. Date is adjustable.
+    - Connection method: USB
+    - Tested by: [syboxez](https://github.com/syboxez) | [link](https://github.com/Benjamin-Wiegand/Flywheel/issues/4)
+
 ### Wireless adapters
 
 - [AAWireless TWO](https://www.aawireless.io/en/products/aawireless-two)

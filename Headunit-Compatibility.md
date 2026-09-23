@@ -43,7 +43,6 @@ If your headunit isn't listed, you accept the risks, and you want to help, pleas
     - Tested by: [Benjamin Wiegand](https://github.com/Benjamin-Wiegand)
 
 - 2020 Hyundai Elantra
-    - Model number: ADPE
     - Software type: Proprietary
     - Software Version: ADPE.USA.SOP.V120.201013.STD_H
     - Authentication: Requires imported keys. Date is adjustable.

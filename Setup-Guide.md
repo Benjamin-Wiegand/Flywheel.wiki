@@ -82,6 +82,8 @@ These prompts allow you to grant Flywheel permission to connect to your car over
 
 If you see the Android Auto app pop up instead, please see [disabling Android Auto](#disable-android-auto) in the setup guide.
 
+If nothing happens, you may need to reboot your phone.
+
 ### Wirelessly
 
 > [!caution]
